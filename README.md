@@ -2,12 +2,12 @@
 
 ### Aspiring Frontend Developer | BCA Student | Web Development & AI
 
-I'm a BCA student passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into real-world projects and continuously improving my development skills.
+I'm a BCA student passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into real-world projects and improving my development skills.
 
 - 🎓 Pursuing BCA (2024–2027)
 - 🌱 Currently learning React.js and modern frontend development
 - 💻 Interested in frontend development and AI-powered applications
-- 🚀 Building projects to strengthen my practical skills
+- 🚀 Building projects to improve my practical skills
 - 🎯 Goal: Become a professional Frontend Developer
 
 ---
@@ -15,7 +15,7 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,azure,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Java, Azure, Git, GitHub, and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,azure,git,github,vscode&theme=dark" alt="HTML CSS JavaScript React Java Azure Git GitHub VS Code" />
 </p>
 
 ---
@@ -23,13 +23,13 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=md-shahzad-ansari&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-shahzad-ansari&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Most used programming languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=md-shahzad-ansari&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub statistics card" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=md-shahzad-ansari&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Most used languages card" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmd-shahzad-ansari&query=%24.public_repos&label=Public%20Repos&logo=github&style=for-the-badge" alt="Public repository count" />
-  <img src="https://img.shields.io/github/stars/md-shahzad-ansari?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars%20Received" alt="Stars received" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmd-shahzad-ansari&query=%24.public_repos&label=PUBLIC%20REPOS&logo=github&style=for-the-badge" alt="Public repositories count" />
+  <img src="https://img.shields.io/github/stars/md-shahzad-ansari?affiliations=OWNER&style=for-the-badge&logo=github&label=STARS%20RECEIVED" alt="Stars received" />
 </p>
 
 ---
@@ -45,7 +45,7 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 ## 📈 Contribution Activity & Commit Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=md-shahzad-ansari&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity and commit graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=md-shahzad-ansari&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ---
@@ -54,17 +54,17 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 
 ### 🎵 Spotify UI Clone
 
-A Spotify-inspired music streaming interface built with frontend technologies.
+A Spotify-inspired music interface built with frontend technologies.
 
-- Designed a clean and modern music UI
-- Focused on layout, styling, and user experience
+- Clean and modern music UI
+- Focus on layout, styling, and user experience
 - Built using HTML, CSS, and JavaScript
 
 🔗 [Live Demo](https://md-shahzad-ansari.github.io/Spotify-clone/)
 
 ### 🌦️ Weather Dashboard
 
-A responsive weather application that displays weather information for searched cities.
+A responsive weather application for searching weather information by city.
 
 - Search weather by city
 - Displays temperature, wind, and humidity
@@ -73,13 +73,13 @@ A responsive weather application that displays weather information for searched 
 
 🔗 [Live Demo](https://md-shahzad-ansari.github.io/Weather-dashboard/)
 
-📂 [Explore My GitHub Repositories](https://github.com/md-shahzad-ansari?tab=repositories)
+📂 [Explore all my repositories](https://github.com/md-shahzad-ansari?tab=repositories)
 
 ---
 
 ## 🎯 Currently Working On
 
-- Improving my JavaScript fundamentals
+- Strengthening JavaScript fundamentals
 - Learning React.js and component-based development
 - Building responsive web applications
 - Exploring AI integration in frontend projects
