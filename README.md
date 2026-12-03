@@ -8,7 +8,7 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 - 🌱 Currently learning React.js and modern frontend development
 - 💻 Interested in frontend development and AI-powered applications
 - 🚀 Building projects to improve my practical skills
-- 🎯 Goal: Become a professional Frontend Developer
+- 🎯 Goal: Become a professional Web Developer
 
 ---
 
