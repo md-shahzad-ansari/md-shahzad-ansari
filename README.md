@@ -45,7 +45,7 @@ I'm a BCA student passionate about building modern, responsive, and user-friendl
 ## 📈 Contribution Activity & Commit Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=md-shahzad-ansari&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=md-shahzad-ansari&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ---
